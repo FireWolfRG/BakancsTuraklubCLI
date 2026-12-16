@@ -14,7 +14,8 @@ while (!sr.EndOfStream)
 Console.WriteLine($"\n\t1. feladat: Túrá száma: \n\t{Tour.Count}");
 
 //2
-//Console.WriteLine($"2. feladat: Összes résztvevő: {Tour[HeadCount].Count} fő");
+var headcount = Tour.Sum(t => t.HeadCount);
+Console.WriteLine($"\n\t2. feladat:Összes résztvevő: \n\t{headcount} ");
 
 //3
 var longesthike = Tour.MaxBy(t => t.Length_km);
